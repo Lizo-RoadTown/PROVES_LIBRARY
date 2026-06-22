@@ -8,7 +8,7 @@ Agentic AI for lean teams building in emergent technology. Extracts what matters
 [![Dashboard](https://img.shields.io/badge/dashboard-live-blue.svg)](https://proves-curation-dashboard.vercel.app/)
 
 Built for engineering teams in rapid prototyping phases who need to move fast without losing embodied knowledge.
-
+https://github.com/Lizo-RoadTown/proves-curation-dashboard
 ---
 
 ## The Problem
