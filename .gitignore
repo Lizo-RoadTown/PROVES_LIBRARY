@@ -146,5 +146,3 @@ credentials/
 # Docs site (GitHub Pages artifacts)
 docs/
 
-# Private production scripts
-production/
