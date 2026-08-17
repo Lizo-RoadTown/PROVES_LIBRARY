@@ -123,7 +123,10 @@ testing_data/
 
 # Legacy/unused folders
 langchain/
-PROVES_AI/
+
+# Separate repositories - published on their own, not nested here
+# curation_dashboard: github.com/Lizo-RoadTown/proves-curation-dashboard
+# PROVES_NOTION:      github.com/Lizo-RoadTown/PROVES_NOTION
 PROVES_NOTION/
 
 # Local setup/config files
