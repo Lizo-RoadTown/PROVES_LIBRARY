@@ -3,7 +3,7 @@
 Agentic AI for lean teams building in emergent technology. Extracts what matters from documentation, verifies it with engineers, and builds a knowledge graph that grows smarter over time.
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
-[![License: All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-red.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Database: Supabase](https://img.shields.io/badge/database-Supabase-3ECF8E.svg)](https://supabase.com)
 [![Dashboard](https://img.shields.io/badge/dashboard-live-blue.svg)](https://proves-curation-dashboard.vercel.app/)
 
@@ -115,9 +115,26 @@ This coupling-aware extraction is what makes the graph useful for risk analysis 
 
 ---
 
-## Access
+## License
 
-This repository is available for viewing and research reference only. For collaboration or access inquiries, contact lizocontactinfo@gmail.com
+Licensed under the [Apache License, Version 2.0](LICENSE). You are free to use, modify, and distribute this work, including commercially, provided you retain the copyright and license notices and state significant changes.
+
+For collaboration inquiries, contact lizocontactinfo@gmail.com
+
+---
+
+## Citation
+
+If you use PROVES Library or the FRAMES methodology in your work, please cite it:
+
+```bibtex
+@software{osborn_proves_library,
+  author  = {Osborn, Elizabeth},
+  title   = {PROVES Library: Agentic Knowledge Capture with the FRAMES Methodology},
+  year    = {2026},
+  url     = {https://github.com/Lizo-RoadTown/PROVES_LIBRARY}
+}
+```
 
 ---
 
@@ -134,4 +151,4 @@ Built for [PROVES Kit](https://github.com/Open-Source-Space-Foundation), an open
 
 ---
 
-© 2026 Elizabeth Osborn. All rights reserved.
+© 2026 Elizabeth Osborn. Licensed under the Apache License 2.0.

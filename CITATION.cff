@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PROVES Library: Agentic Knowledge Capture with the FRAMES Methodology"
+abstract: >-
+  An agentic knowledge capture system that extracts couplings from engineering
+  artifacts to build a resilience graph for space mission teams, using the FRAMES
+  methodology (Framework for Resilience Assessment in Modular Engineering Systems).
+authors:
+  - family-names: Osborn
+    given-names: Elizabeth
+    email: lizocontactinfo@gmail.com
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/Lizo-RoadTown/PROVES_LIBRARY"
+year: 2026
+keywords:
+  - knowledge-graph
+  - systems-engineering
+  - resilience
+  - cubesat
+  - agentic-ai
